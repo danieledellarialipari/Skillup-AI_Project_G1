@@ -48,3 +48,9 @@ vere — una l'aveva mancata anche la review umana della settimana prima.
   ma non ho avuto tempo di provarci.
 
 Se trovate cose da sistemare ditemelo, cosi' imparo.
+
+## Cosa ho cambiato
+ - Trasposto .claude in .opencode. Ho riscritto l'hook in plugin.
+ - Divisi l'unico subagent in 3 subagent per movimenti, api ed importi
+ - Migliorate le description, perché era troppo generica
+ - Ridotti i ruoli dei reviewer, dando soltanto ruoli read-only
